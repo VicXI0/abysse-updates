@@ -1,105 +1,125 @@
 {
- "version": "19.4",
+ "version": "19.5",
  "items": [
-  "Nouvel écran de lancement aux couleurs d'Abysse.",
-  "Le titre de la phase 2 des boss reste affiché plus longtemps.",
-  "Compteur de cristaux plus contrasté.",
-  "Objets pas encore trouvés : une icône de leur catégorie au lieu d'un « ? »."
+  "Joue à la souris : clic gauche pour frapper, clic droit pour le sort, et tu vises vers le curseur.",
+  "Trois nouvelles armes : l'Égide du Gardien, la Rapière d'Écume et l'Encensoir des Cendres.",
+  "Cinq runes d'enchantement à poser sur ton arme : Braise, Givre, Orage, Sève et Tranchant.",
+  "Menus et inventaire à la souris : survol, clic et molette."
  ],
  "changes": {
-  "Interface": [
-   "Écran de lancement Abysse (au lieu de l'écran gris).",
-   "Cristaux : gemme plus nette, chiffre plus lisible sur fond clair.",
-   "Titre de phase 2 visible 5 secondes et demie."
+  "Souris": [
+   "Clic gauche : frapper · clic droit : sort · clic molette : verrouiller · boutons 4 et 5 : Ruée et grappin.",
+   "Attaques, sorts, grappin et Laser Lueur visent le curseur.",
+   "Options → Souris pour tout couper ; les boutons de souris se changent dans Options → Touches."
   ],
-  "Inventaire": [
-   "Les objets à trouver montrent la silhouette de leur catégorie.",
-   "« Pas encore trouvé » écrit en grand.",
-   "Toutes les armes ont la même taille dans la grille."
+  "Armes": [
+   "Égide du Gardien : un bouclier qui renvoie les tirs ennemis. Maintenir : Rempart. Chez la marchande.",
+   "Rapière d'Écume : estocs rapides, botte au 3e coup. Maintenir : Mille Piqûres. Le Léviathan des Coraux la garde.",
+   "Encensoir des Cendres : laisse des braises au sol. Maintenir : Brasier. Le Forgeron de Magma le garde."
+  ],
+  "Runes": [
+   "Nouvel onglet Runes dans l'inventaire : une rune à la fois, à changer sur un banc.",
+   "Braise et Tranchant chez la marchande ; Givre, Sève et Orage chez les gardiens des Échos."
   ]
  },
  "i18n": {
   "en": {
    "items": [
-    "New launch screen in Abysse's colours.",
-    "The boss phase 2 title stays on screen longer.",
-    "Higher-contrast crystal counter.",
-    "Items not found yet: a category icon instead of a “?”."
+    "Play with the mouse: left click to strike, right click for your spell, and you aim at the cursor.",
+    "Three new weapons: the Warden's Aegis, the Seafoam Rapier and the Censer of Ashes.",
+    "Five enchantment runes to set on your weapon: Ember, Frost, Storm, Sap and Keen.",
+    "Menus and inventory work with the mouse: hover, click and scroll."
    ],
    "changes": {
-    "Interface": [
-     "Abysse launch screen (instead of the grey screen).",
-     "Crystals: sharper gem, number easier to read on light backgrounds.",
-     "Phase 2 title shown for five and a half seconds."
+    "Mouse": [
+     "Left click: strike · right click: spell · middle click: lock on · buttons 4 and 5: Dash and grapple.",
+     "Attacks, spells, grapple and Glow Laser aim at the cursor.",
+     "Options → Mouse turns it all off; mouse buttons can be changed in Options → Keys."
     ],
-    "Inventory": [
-     "Items to find show their category's silhouette.",
-     "“Not found yet” written large.",
-     "All weapons are the same size in the grid."
+    "Weapons": [
+     "Warden's Aegis: a shield that sends enemy shots back. Hold: Rampart. Sold by the merchant.",
+     "Seafoam Rapier: fast thrusts, a riposte on the 3rd hit. Hold: Thousand Stings. Held by the Coral Leviathan.",
+     "Censer of Ashes: leaves embers on the ground. Hold: Blaze. Held by the Magma Smith."
+    ],
+    "Runes": [
+     "New Runes tab in the inventory: one rune at a time, changed at a bench.",
+     "Ember and Keen from the merchant; Frost, Sap and Storm from the guardians of the Echoes."
     ]
    }
   },
   "it": {
    "items": [
-    "Nuova schermata di avvio con i colori di Abysse.",
-    "Il titolo della fase 2 dei boss resta più a lungo.",
-    "Contatore dei cristalli più contrastato.",
-    "Oggetti non ancora trovati: un'icona della categoria invece di un «?»."
+    "Gioca col mouse: clic sinistro per colpire, clic destro per l'incantesimo, e miri verso il cursore.",
+    "Tre nuove armi: l'Egida del Guardiano, lo Stocco di Schiuma e il Turibolo delle Ceneri.",
+    "Cinque rune d'incantamento da posare sulla tua arma: Brace, Gelo, Tempesta, Linfa e Tagliente.",
+    "Menu e inventario col mouse: passaggio, clic e rotellina."
    ],
    "changes": {
-    "Interfaccia": [
-     "Schermata di avvio di Abysse (invece di quella grigia).",
-     "Cristalli: gemma più nitida, numero più leggibile su sfondo chiaro.",
-     "Titolo della fase 2 visibile cinque secondi e mezzo."
+    "Mouse": [
+     "Clic sinistro: colpire · clic destro: incantesimo · clic rotellina: agganciare · tasti 4 e 5: Scatto e rampino.",
+     "Attacchi, incantesimi, rampino e Laser di Luce mirano al cursore.",
+     "Opzioni → Mouse per disattivare tutto; i tasti del mouse si cambiano in Opzioni → Tasti."
     ],
-    "Inventario": [
-     "Gli oggetti da trovare mostrano la sagoma della categoria.",
-     "«Non ancora trovato» scritto in grande.",
-     "Tutte le armi hanno la stessa dimensione nella griglia."
+    "Armi": [
+     "Egida del Guardiano: uno scudo che rimanda i colpi nemici. Tieni premuto: Baluardo. Dalla mercante.",
+     "Stocco di Schiuma: affondi rapidi, stoccata al 3º colpo. Tieni premuto: Mille Punture. Lo custodisce il Leviatano dei Coralli.",
+     "Turibolo delle Ceneri: lascia braci a terra. Tieni premuto: Rogo. Lo custodisce il Fabbro di Magma."
+    ],
+    "Rune": [
+     "Nuova scheda Rune nell'inventario: una runa alla volta, da cambiare su una panchina.",
+     "Brace e Tagliente dalla mercante; Gelo, Linfa e Tempesta dai guardiani degli Echi."
     ]
    }
   },
   "de": {
    "items": [
-    "Neuer Startbildschirm in den Farben von Abysse.",
-    "Der Titel der Boss-Phase 2 bleibt länger stehen.",
-    "Kristallzähler mit mehr Kontrast.",
-    "Noch nicht gefundene Gegenstände: ein Kategorie-Symbol statt „?“."
+    "Spiel mit der Maus: Linksklick zum Schlagen, Rechtsklick für den Zauber, gezielt wird zum Mauszeiger.",
+    "Drei neue Waffen: die Ägide des Wächters, das Gischtrapier und das Weihrauchfass der Asche.",
+    "Fünf Verzauberungsrunen für deine Waffe: Glut, Frost, Sturm, Saft und Schneide.",
+    "Menüs und Inventar mit der Maus: Zeigen, Klicken und Mausrad."
    ],
    "changes": {
-    "Oberfläche": [
-     "Abysse-Startbildschirm (statt des grauen Bildschirms).",
-     "Kristalle: schärferes Juwel, Zahl auf hellem Grund besser lesbar.",
-     "Titel der Phase 2 fünfeinhalb Sekunden sichtbar."
+    "Maus": [
+     "Linksklick: Schlag · Rechtsklick: Zauber · Mittelklick: Anvisieren · Tasten 4 und 5: Sprint und Greifhaken.",
+     "Angriffe, Zauber, Greifhaken und Glimmlaser zielen zum Mauszeiger.",
+     "Optionen → Maus schaltet alles ab; Maustasten lassen sich unter Optionen → Tasten ändern."
     ],
-    "Inventar": [
-     "Zu findende Gegenstände zeigen die Silhouette ihrer Kategorie.",
-     "„Noch nicht gefunden“ groß geschrieben.",
-     "Alle Waffen sind im Raster gleich groß."
+    "Waffen": [
+     "Ägide des Wächters: ein Schild, der feindliche Schüsse zurückwirft. Halten: Bollwerk. Bei der Händlerin.",
+     "Gischtrapier: schnelle Stiche, Konter beim 3. Treffer. Halten: Tausend Stiche. Der Korallen-Leviathan hütet es.",
+     "Weihrauchfass der Asche: hinterlässt Glut am Boden. Halten: Feuersbrunst. Der Magmaschmied hütet es."
+    ],
+    "Runen": [
+     "Neuer Reiter Runen im Inventar: eine Rune zur Zeit, auf einer Bank wechseln.",
+     "Glut und Schneide bei der Händlerin; Frost, Saft und Sturm bei den Wächtern der Echos."
     ]
    }
   },
   "qc": {
    "items": [
-    "Nouvel écran de lancement aux couleurs d'Abysse.",
-    "Le titre de la phase 2 des boss reste affiché plus longtemps.",
-    "Compteur de cristaux plus contrasté.",
-    "Objets pas encore trouvés : une icône de leur catégorie au lieu d'un « ? »."
+    "Joue à la souris : clic gauche pour frapper, clic droit pour le sort, et tu vises vers le curseur.",
+    "Trois nouvelles armes : l'Égide du Gardien, la Rapière d'Écume et l'Encensoir des Cendres.",
+    "Cinq runes d'enchantement à poser sur ton arme : Braise, Givre, Orage, Sève et Tranchant.",
+    "Menus et inventaire à la souris : survol, clic et molette."
    ],
    "changes": {
-    "Interface": [
-     "Écran de lancement Abysse (au lieu de l'écran gris).",
-     "Cristaux : gemme plus nette, chiffre plus lisible sur fond pâle.",
-     "Titre de phase 2 visible cinq secondes et demie."
+    "Souris": [
+     "Clic gauche : frapper · clic droit : sort · clic molette : verrouiller · boutons 4 et 5 : Ruée et grappin.",
+     "Attaques, sorts, grappin et Laser Lueur visent le curseur.",
+     "Options → Souris pour tout couper ; les boutons de souris se changent dans Options → Touches."
     ],
-    "Inventaire": [
-     "Les objets à trouver montrent la silhouette de leur catégorie.",
-     "« Pas encore trouvé » écrit en gros.",
-     "Toutes les armes ont la même grosseur dans la grille."
+    "Armes": [
+     "Égide du Gardien : un bouclier qui renvoie les tirs ennemis. Maintenir : Rempart. Chez la marchande.",
+     "Rapière d'Écume : estocs rapides, botte au 3e coup. Maintenir : Mille Piqûres. Le Léviathan des Coraux la garde.",
+     "Encensoir des Cendres : laisse des braises au sol. Maintenir : Brasier. Le Forgeron de Magma le garde."
+    ],
+    "Runes": [
+     "Nouvel onglet Runes dans l'inventaire : une rune à la fois, à changer sur un banc.",
+     "Braise et Tranchant chez la marchande ; Givre, Sève et Orage chez les gardiens des Échos."
     ]
    }
   }
  },
- "size": 29347296,
- "notes": "Retours design : lancement, cristaux, inventaire."
+ "size": 29388848,
+ "notes": "Joue à la souris : clic gauche pour frapper, clic droit pour le sort, et tu vises vers le curseur."
 }
