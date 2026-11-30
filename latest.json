@@ -1,65 +1,85 @@
 {
- "version": "19.5.1",
+ "version": "19.6",
  "items": [
-  "Un bouton « Redémarrer » pour installer les mises à jour, dans le menu pause et sur l'écran titre."
+  "Didacticiel refait : un objectif à la fois, avec tes touches, et une coche quand c'est réussi.",
+  "Attaque : la flèche (ou le stick) tenue décide toujours de la direction, même en jouant à la souris."
  ],
  "changes": {
-  "Mises à jour": [
-   "Quand une mise à jour finit de se télécharger en jeu, un message dit où redémarrer.",
-   "Menu pause : « Redémarrer · vX prête » tout en bas, tant qu'une mise à jour attend.",
-   "Écran titre : « Redémarrer pour mettre à jour » en tête du menu, même après « Au prochain lancement »."
+  "Didacticiel": [
+   "Une carte en bas de l'écran dit quoi faire maintenant (étape 3 / 6…), avec les touches du clavier, de la manette ou de la souris.",
+   "Chaque objectif se valide quand tu le réussis vraiment : sauter, grimper, frapper, rebondir sur les pics, te soigner, t'asseoir au banc.",
+   "Pour apprendre le soin, l'âme est remplie d'avance."
+  ],
+  "Combat": [
+   "Tenir ← en frappant attaque derrière toi, même si le curseur est devant ; sans flèche, on vise le curseur."
   ]
  },
  "i18n": {
   "en": {
    "items": [
-    "A “Restart” button to install updates, in the pause menu and on the title screen."
+    "Tutorial remade: one goal at a time, with your controls, and a tick when you've done it.",
+    "Attacks: the held arrow (or stick) always decides the direction, even when playing with the mouse."
    ],
    "changes": {
-    "Updates": [
-     "When an update finishes downloading during play, a message tells you where to restart.",
-     "Pause menu: “Restart · vX ready” at the bottom while an update is waiting.",
-     "Title screen: “Restart to update” at the top of the menu, even after “Next launch”."
+    "Tutorial": [
+     "A card at the bottom of the screen tells you what to do now (step 3 / 6…), with keyboard, controller or mouse buttons.",
+     "Each goal is ticked off when you really do it: jump, climb, strike, bounce on spikes, heal, sit on the bench.",
+     "To learn healing, your soul is filled up beforehand."
+    ],
+    "Combat": [
+     "Holding ← while striking attacks behind you, even if the cursor is in front; with no arrow held, you aim at the cursor."
     ]
    }
   },
   "it": {
    "items": [
-    "Un pulsante « Riavvia » per installare gli aggiornamenti, nel menu di pausa e nella schermata del titolo."
+    "Tutorial rifatto: un obiettivo alla volta, con i tuoi comandi, e una spunta quando ci riesci.",
+    "Attacchi: la freccia (o lo stick) tenuta decide sempre la direzione, anche giocando col mouse."
    ],
    "changes": {
-    "Aggiornamenti": [
-     "Quando un aggiornamento finisce di scaricarsi durante il gioco, un messaggio ti dice dove riavviare.",
-     "Menu di pausa: « Riavvia · vX pronta » in fondo, finché un aggiornamento è in attesa.",
-     "Schermata del titolo: « Riavvia per aggiornare » in cima al menu, anche dopo « Al prossimo avvio »."
+    "Tutorial": [
+     "Una scheda in basso dice cosa fare adesso (passo 3 / 6…), con i tasti della tastiera, del controller o del mouse.",
+     "Ogni obiettivo si convalida quando lo fai davvero: saltare, arrampicarti, colpire, rimbalzare sulle punte, curarti, sederti sulla panchina.",
+     "Per imparare a curarti, l'anima viene riempita prima."
+    ],
+    "Combattimento": [
+     "Tenendo ← mentre colpisci attacchi alle tue spalle, anche se il cursore è davanti; senza frecce, miri al cursore."
     ]
    }
   },
   "de": {
    "items": [
-    "Ein „Neu starten“-Knopf zum Installieren von Updates, im Pausenmenü und auf dem Titelbildschirm."
+    "Tutorial neu gemacht: ein Ziel nach dem anderen, mit deinen Tasten, und ein Haken, wenn es geschafft ist.",
+    "Angriffe: der gehaltene Pfeil (oder Stick) bestimmt immer die Richtung, auch beim Spielen mit der Maus."
    ],
    "changes": {
-    "Updates": [
-     "Wenn ein Update während des Spiels fertig geladen ist, sagt dir eine Meldung, wo du neu startest.",
-     "Pausenmenü: „Neu starten · vX bereit“ ganz unten, solange ein Update wartet.",
-     "Titelbildschirm: „Neu starten zum Aktualisieren“ oben im Menü, auch nach „Beim nächsten Start“."
+    "Tutorial": [
+     "Eine Karte unten im Bild sagt dir, was jetzt zu tun ist (Schritt 3 / 6…), mit Tastatur-, Controller- oder Maustasten.",
+     "Jedes Ziel wird abgehakt, wenn du es wirklich schaffst: springen, klettern, schlagen, auf Stacheln abprallen, heilen, auf der Bank sitzen.",
+     "Zum Lernen des Heilens wird deine Seele vorher aufgefüllt."
+    ],
+    "Kampf": [
+     "Hältst du beim Schlagen ←, greifst du hinter dir an, auch wenn der Mauszeiger vorne ist; ohne Pfeil zielst du zum Mauszeiger."
     ]
    }
   },
   "qc": {
    "items": [
-    "Un bouton « Redémarrer » pour installer les mises à jour, dans le menu pause et sur l'écran titre."
+    "Didacticiel refait : un objectif à la fois, avec tes touches, et une coche quand c'est réussi.",
+    "Attaque : la flèche (ou le stick) tenue décide toujours de la direction, même en jouant à la souris."
    ],
    "changes": {
-    "Mises à jour": [
-     "Quand une mise à jour finit de se télécharger en jeu, un message dit où redémarrer.",
-     "Menu pause : « Redémarrer · vX prête » tout en bas, tant qu'une mise à jour attend.",
-     "Écran titre : « Redémarrer pour mettre à jour » en tête du menu, même après « Au prochain lancement »."
+    "Didacticiel": [
+     "Une carte en bas de l'écran dit quoi faire maintenant (étape 3 / 6…), avec les touches du clavier, de la manette ou de la souris.",
+     "Chaque objectif se valide quand tu le réussis vraiment : sauter, grimper, frapper, rebondir sur les pics, te soigner, t'asseoir au banc.",
+     "Pour apprendre le soin, l'âme est remplie d'avance."
+    ],
+    "Combat": [
+     "Tenir ← en frappant attaque derrière toi, même si le curseur est devant ; sans flèche, on vise le curseur."
     ]
    }
   }
  },
- "size": 29387312,
- "notes": "Un bouton « Redémarrer » pour installer les mises à jour, dans le menu pause et sur l'écran titre."
+ "size": 29400784,
+ "notes": "Didacticiel refait : un objectif à la fois, avec tes touches, et une coche quand c'est réussi."
 }
