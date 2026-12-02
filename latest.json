@@ -1,85 +1,120 @@
 {
- "version": "19.6",
+ "version": "19.8",
  "items": [
-  "Didacticiel refait : un objectif à la fois, avec tes touches, et une coche quand c'est réussi.",
-  "Attaque : la flèche (ou le stick) tenue décide toujours de la direction, même en jouant à la souris."
+  "Nouveau pouvoir : une démo animée montre le geste, puis un petit entraînement guidé.",
+  "Pause → Techniques : revois chaque geste quand tu veux.",
+  "Où aller : un objectif dans la pause, un repère sur la carte et une flèche en jeu.",
+  "Didacticiel refait : une démo à côté de chaque consigne."
  ],
  "changes": {
-  "Didacticiel": [
-   "Une carte en bas de l'écran dit quoi faire maintenant (étape 3 / 6…), avec les touches du clavier, de la manette ou de la souris.",
-   "Chaque objectif se valide quand tu le réussis vraiment : sauter, grimper, frapper, rebondir sur les pics, te soigner, t'asseoir au banc.",
-   "Pour apprendre le soin, l'âme est remplie d'avance."
+  "Pouvoirs": [
+   "Écran façon Sonic Frontiers : la démo du geste en grand, les touches qui s'allument, une ligne d'explication.",
+   "Entraînement juste après (« Fais 3 ruées · 1/3 ») qui se coche quand tu réussis.",
+   "Menu Techniques dans la pause : gestes de base et pouvoirs, avec leur version maintenue."
   ],
-  "Combat": [
-   "Tenir ← en frappant attaque derrière toi, même si le curseur est devant ; sans flèche, on vise le curseur."
+  "Se repérer": [
+   "Objectif conseillé : le gardien rencontré mais pas vaincu, sinon le passage inexploré le plus proche.",
+   "Repère doré sur la carte et flèche vers la bonne porte (Options → Boussole pour la couper)."
+  ],
+  "Lisibilité": [
+   "Plus jamais deux textes l'un sur l'autre : les messages attendent leur tour et reviennent à la ligne.",
+   "Didacticiel : une carte de bienvenue, puis une démo animée à côté de chaque objectif."
   ]
  },
  "i18n": {
   "en": {
    "items": [
-    "Tutorial remade: one goal at a time, with your controls, and a tick when you've done it.",
-    "Attacks: the held arrow (or stick) always decides the direction, even when playing with the mouse."
+    "New power: an animated demo shows the move, then a short guided practice.",
+    "Pause → Techniques: review every move whenever you want.",
+    "Where to go: a goal in the pause menu, a marker on the map and an arrow in game.",
+    "Tutorial redone: a demo next to every instruction."
    ],
    "changes": {
-    "Tutorial": [
-     "A card at the bottom of the screen tells you what to do now (step 3 / 6…), with keyboard, controller or mouse buttons.",
-     "Each goal is ticked off when you really do it: jump, climb, strike, bounce on spikes, heal, sit on the bench.",
-     "To learn healing, your soul is filled up beforehand."
+    "Powers": [
+     "Sonic Frontiers-style screen: the move's demo up close, keys lighting up, one line of explanation.",
+     "Practice right after (“Do 3 dashes · 1/3”) that ticks off when you succeed.",
+     "Techniques menu in the pause: basic moves and powers, with their held version."
     ],
-    "Combat": [
-     "Holding ← while striking attacks behind you, even if the cursor is in front; with no arrow held, you aim at the cursor."
+    "Finding your way": [
+     "Suggested goal: a guardian you met but haven't beaten, otherwise the nearest unexplored passage.",
+     "Golden marker on the map and an arrow to the right door (Options → Compass to turn it off)."
+    ],
+    "Readability": [
+     "Never two texts on top of each other again: messages wait their turn and wrap.",
+     "Tutorial: a welcome card, then an animated demo next to each goal."
     ]
    }
   },
   "it": {
    "items": [
-    "Tutorial rifatto: un obiettivo alla volta, con i tuoi comandi, e una spunta quando ci riesci.",
-    "Attacchi: la freccia (o lo stick) tenuta decide sempre la direzione, anche giocando col mouse."
+    "Nuovo potere: una demo animata mostra il gesto, poi un breve allenamento guidato.",
+    "Pausa → Tecniche: rivedi ogni gesto quando vuoi.",
+    "Dove andare: un obiettivo nella pausa, un segnale sulla mappa e una freccia in gioco.",
+    "Tutorial rifatto: una demo accanto a ogni istruzione."
    ],
    "changes": {
-    "Tutorial": [
-     "Una scheda in basso dice cosa fare adesso (passo 3 / 6…), con i tasti della tastiera, del controller o del mouse.",
-     "Ogni obiettivo si convalida quando lo fai davvero: saltare, arrampicarti, colpire, rimbalzare sulle punte, curarti, sederti sulla panchina.",
-     "Per imparare a curarti, l'anima viene riempita prima."
+    "Poteri": [
+     "Schermata alla Sonic Frontiers: la demo del gesto in grande, i tasti che si illuminano, una riga di spiegazione.",
+     "Allenamento subito dopo («Fai 3 scatti · 1/3») che si spunta quando riesci.",
+     "Menu Tecniche nella pausa: gesti di base e poteri, con la loro versione tenuta."
     ],
-    "Combattimento": [
-     "Tenendo ← mentre colpisci attacchi alle tue spalle, anche se il cursore è davanti; senza frecce, miri al cursore."
+    "Orientarsi": [
+     "Obiettivo consigliato: il guardiano incontrato ma non sconfitto, altrimenti il passaggio inesplorato più vicino.",
+     "Segnale dorato sulla mappa e freccia verso la porta giusta (Opzioni → Bussola per disattivarla)."
+    ],
+    "Leggibilità": [
+     "Mai più due testi sovrapposti: i messaggi aspettano il loro turno e vanno a capo.",
+     "Tutorial: una scheda di benvenuto, poi una demo animata accanto a ogni obiettivo."
     ]
    }
   },
   "de": {
    "items": [
-    "Tutorial neu gemacht: ein Ziel nach dem anderen, mit deinen Tasten, und ein Haken, wenn es geschafft ist.",
-    "Angriffe: der gehaltene Pfeil (oder Stick) bestimmt immer die Richtung, auch beim Spielen mit der Maus."
+    "Neue Fähigkeit: Eine animierte Demo zeigt die Bewegung, dann ein kurzes geführtes Training.",
+    "Pause → Techniken: Sieh dir jede Bewegung jederzeit an.",
+    "Wohin: ein Ziel im Pausenmenü, eine Markierung auf der Karte und ein Pfeil im Spiel.",
+    "Tutorial neu: eine Demo neben jeder Anweisung."
    ],
    "changes": {
-    "Tutorial": [
-     "Eine Karte unten im Bild sagt dir, was jetzt zu tun ist (Schritt 3 / 6…), mit Tastatur-, Controller- oder Maustasten.",
-     "Jedes Ziel wird abgehakt, wenn du es wirklich schaffst: springen, klettern, schlagen, auf Stacheln abprallen, heilen, auf der Bank sitzen.",
-     "Zum Lernen des Heilens wird deine Seele vorher aufgefüllt."
+    "Fähigkeiten": [
+     "Bildschirm wie in Sonic Frontiers: die Demo groß, aufleuchtende Tasten, eine Zeile Erklärung.",
+     "Training direkt danach („Mach 3 Sprints · 1/3“), das sich abhakt, wenn du es schaffst.",
+     "Techniken-Menü in der Pause: Grundbewegungen und Fähigkeiten, mit gehaltener Version."
     ],
-    "Kampf": [
-     "Hältst du beim Schlagen ←, greifst du hinter dir an, auch wenn der Mauszeiger vorne ist; ohne Pfeil zielst du zum Mauszeiger."
+    "Orientierung": [
+     "Empfohlenes Ziel: ein getroffener, aber unbesiegter Wächter, sonst der nächste unerforschte Durchgang.",
+     "Goldene Markierung auf der Karte und Pfeil zur richtigen Tür (Optionen → Kompass zum Ausschalten)."
+    ],
+    "Lesbarkeit": [
+     "Nie wieder zwei Texte übereinander: Meldungen warten, bis sie dran sind, und brechen um.",
+     "Tutorial: eine Willkommenskarte, dann eine animierte Demo neben jedem Ziel."
     ]
    }
   },
   "qc": {
    "items": [
-    "Didacticiel refait : un objectif à la fois, avec tes touches, et une coche quand c'est réussi.",
-    "Attaque : la flèche (ou le stick) tenue décide toujours de la direction, même en jouant à la souris."
+    "Nouveau pouvoir : une démo animée montre le geste, pis un petit entraînement guidé.",
+    "Pause → Techniques : revois chaque geste quand tu veux.",
+    "Où aller : un objectif dans la pause, un repère sur la carte pis une flèche en jeu.",
+    "Didacticiel refait : une démo à côté de chaque consigne."
    ],
    "changes": {
-    "Didacticiel": [
-     "Une carte en bas de l'écran dit quoi faire maintenant (étape 3 / 6…), avec les touches du clavier, de la manette ou de la souris.",
-     "Chaque objectif se valide quand tu le réussis vraiment : sauter, grimper, frapper, rebondir sur les pics, te soigner, t'asseoir au banc.",
-     "Pour apprendre le soin, l'âme est remplie d'avance."
+    "Pouvoirs": [
+     "Écran à la Sonic Frontiers : la démo du geste en grand, les touches qui s'allument, une ligne d'explication.",
+     "Entraînement juste après (« Fais 3 ruées · 1/3 ») qui se coche quand tu réussis.",
+     "Menu Techniques dans la pause : gestes de base pis pouvoirs, avec leur version maintenue."
     ],
-    "Combat": [
-     "Tenir ← en frappant attaque derrière toi, même si le curseur est devant ; sans flèche, on vise le curseur."
+    "Se repérer": [
+     "Objectif conseillé : le gardien rencontré mais pas battu, sinon le passage inexploré le plus proche.",
+     "Repère doré sur la carte pis flèche vers la bonne porte (Options → Boussole pour la fermer)."
+    ],
+    "Lisibilité": [
+     "Pus jamais deux textes un par-dessus l'autre : les messages attendent leur tour pis reviennent à la ligne.",
+     "Didacticiel : une carte de bienvenue, pis une démo animée à côté de chaque objectif."
     ]
    }
   }
  },
- "size": 29400784,
- "notes": "Didacticiel refait : un objectif à la fois, avec tes touches, et une coche quand c'est réussi."
+ "size": 29491632,
+ "notes": "Nouveau pouvoir : une démo animée montre le geste, puis un petit entraînement guidé."
 }
