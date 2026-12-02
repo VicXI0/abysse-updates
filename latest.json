@@ -1,120 +1,70 @@
 {
- "version": "19.8",
+ "version": "19.9",
  "items": [
-  "Nouveau pouvoir : une démo animée montre le geste, puis un petit entraînement guidé.",
-  "Pause → Techniques : revois chaque geste quand tu veux.",
-  "Où aller : un objectif dans la pause, un repère sur la carte et une flèche en jeu.",
-  "Didacticiel refait : une démo à côté de chaque consigne."
+  "« Signaler un problème » envoie maintenant le rapport tout seul.",
+  "Tu peux écrire en une phrase ce qui s'est passé avant d'envoyer."
  ],
  "changes": {
-  "Pouvoirs": [
-   "Écran façon Sonic Frontiers : la démo du geste en grand, les touches qui s'allument, une ligne d'explication.",
-   "Entraînement juste après (« Fais 3 ruées · 1/3 ») qui se coche quand tu réussis.",
-   "Menu Techniques dans la pause : gestes de base et pouvoirs, avec leur version maintenue."
-  ],
-  "Se repérer": [
-   "Objectif conseillé : le gardien rencontré mais pas vaincu, sinon le passage inexploré le plus proche.",
-   "Repère doré sur la carte et flèche vers la bonne porte (Options → Boussole pour la couper)."
-  ],
-  "Lisibilité": [
-   "Plus jamais deux textes l'un sur l'autre : les messages attendent leur tour et reviennent à la ligne.",
-   "Didacticiel : une carte de bienvenue, puis une démo animée à côté de chaque objectif."
+  "Rapports": [
+   "Pause → Signaler un problème : une case pour décrire le souci, puis Envoyer.",
+   "Le rapport (version, salle, pouvoirs, erreurs) part directement, sans compte ni adresse.",
+   "Sans internet, il est copié pour être collé dans un message."
   ]
  },
  "i18n": {
   "en": {
    "items": [
-    "New power: an animated demo shows the move, then a short guided practice.",
-    "Pause → Techniques: review every move whenever you want.",
-    "Where to go: a goal in the pause menu, a marker on the map and an arrow in game.",
-    "Tutorial redone: a demo next to every instruction."
+    "“Report a problem” now sends the report on its own.",
+    "You can write in one sentence what happened before sending."
    ],
    "changes": {
-    "Powers": [
-     "Sonic Frontiers-style screen: the move's demo up close, keys lighting up, one line of explanation.",
-     "Practice right after (“Do 3 dashes · 1/3”) that ticks off when you succeed.",
-     "Techniques menu in the pause: basic moves and powers, with their held version."
-    ],
-    "Finding your way": [
-     "Suggested goal: a guardian you met but haven't beaten, otherwise the nearest unexplored passage.",
-     "Golden marker on the map and an arrow to the right door (Options → Compass to turn it off)."
-    ],
-    "Readability": [
-     "Never two texts on top of each other again: messages wait their turn and wrap.",
-     "Tutorial: a welcome card, then an animated demo next to each goal."
+    "Reports": [
+     "Pause → Report a problem: a box to describe the issue, then Send.",
+     "The report (version, room, powers, errors) goes straight through, no account or address needed.",
+     "Without internet, it's copied so you can paste it into a message."
     ]
    }
   },
   "it": {
    "items": [
-    "Nuovo potere: una demo animata mostra il gesto, poi un breve allenamento guidato.",
-    "Pausa → Tecniche: rivedi ogni gesto quando vuoi.",
-    "Dove andare: un obiettivo nella pausa, un segnale sulla mappa e una freccia in gioco.",
-    "Tutorial rifatto: una demo accanto a ogni istruzione."
+    "«Segnala un problema» ora invia il rapporto da solo.",
+    "Puoi scrivere in una frase cos'è successo prima di inviare."
    ],
    "changes": {
-    "Poteri": [
-     "Schermata alla Sonic Frontiers: la demo del gesto in grande, i tasti che si illuminano, una riga di spiegazione.",
-     "Allenamento subito dopo («Fai 3 scatti · 1/3») che si spunta quando riesci.",
-     "Menu Tecniche nella pausa: gesti di base e poteri, con la loro versione tenuta."
-    ],
-    "Orientarsi": [
-     "Obiettivo consigliato: il guardiano incontrato ma non sconfitto, altrimenti il passaggio inesplorato più vicino.",
-     "Segnale dorato sulla mappa e freccia verso la porta giusta (Opzioni → Bussola per disattivarla)."
-    ],
-    "Leggibilità": [
-     "Mai più due testi sovrapposti: i messaggi aspettano il loro turno e vanno a capo.",
-     "Tutorial: una scheda di benvenuto, poi una demo animata accanto a ogni obiettivo."
+    "Rapporti": [
+     "Pausa → Segnala un problema: una casella per descrivere il problema, poi Invia.",
+     "Il rapporto (versione, stanza, poteri, errori) parte direttamente, senza account né indirizzo.",
+     "Senza internet viene copiato per incollarlo in un messaggio."
     ]
    }
   },
   "de": {
    "items": [
-    "Neue Fähigkeit: Eine animierte Demo zeigt die Bewegung, dann ein kurzes geführtes Training.",
-    "Pause → Techniken: Sieh dir jede Bewegung jederzeit an.",
-    "Wohin: ein Ziel im Pausenmenü, eine Markierung auf der Karte und ein Pfeil im Spiel.",
-    "Tutorial neu: eine Demo neben jeder Anweisung."
+    "„Problem melden“ sendet den Bericht jetzt von selbst.",
+    "Du kannst vor dem Senden in einem Satz schreiben, was passiert ist."
    ],
    "changes": {
-    "Fähigkeiten": [
-     "Bildschirm wie in Sonic Frontiers: die Demo groß, aufleuchtende Tasten, eine Zeile Erklärung.",
-     "Training direkt danach („Mach 3 Sprints · 1/3“), das sich abhakt, wenn du es schaffst.",
-     "Techniken-Menü in der Pause: Grundbewegungen und Fähigkeiten, mit gehaltener Version."
-    ],
-    "Orientierung": [
-     "Empfohlenes Ziel: ein getroffener, aber unbesiegter Wächter, sonst der nächste unerforschte Durchgang.",
-     "Goldene Markierung auf der Karte und Pfeil zur richtigen Tür (Optionen → Kompass zum Ausschalten)."
-    ],
-    "Lesbarkeit": [
-     "Nie wieder zwei Texte übereinander: Meldungen warten, bis sie dran sind, und brechen um.",
-     "Tutorial: eine Willkommenskarte, dann eine animierte Demo neben jedem Ziel."
+    "Berichte": [
+     "Pause → Problem melden: ein Feld zur Beschreibung, dann Senden.",
+     "Der Bericht (Version, Raum, Fähigkeiten, Fehler) geht direkt raus, ohne Konto oder Adresse.",
+     "Ohne Internet wird er kopiert, damit du ihn in eine Nachricht einfügen kannst."
     ]
    }
   },
   "qc": {
    "items": [
-    "Nouveau pouvoir : une démo animée montre le geste, pis un petit entraînement guidé.",
-    "Pause → Techniques : revois chaque geste quand tu veux.",
-    "Où aller : un objectif dans la pause, un repère sur la carte pis une flèche en jeu.",
-    "Didacticiel refait : une démo à côté de chaque consigne."
+    "« Signaler un problème » envoie astheure le rapport tout seul.",
+    "Tu peux écrire en une phrase ce qui s'est passé avant d'envoyer."
    ],
    "changes": {
-    "Pouvoirs": [
-     "Écran à la Sonic Frontiers : la démo du geste en grand, les touches qui s'allument, une ligne d'explication.",
-     "Entraînement juste après (« Fais 3 ruées · 1/3 ») qui se coche quand tu réussis.",
-     "Menu Techniques dans la pause : gestes de base pis pouvoirs, avec leur version maintenue."
-    ],
-    "Se repérer": [
-     "Objectif conseillé : le gardien rencontré mais pas battu, sinon le passage inexploré le plus proche.",
-     "Repère doré sur la carte pis flèche vers la bonne porte (Options → Boussole pour la fermer)."
-    ],
-    "Lisibilité": [
-     "Pus jamais deux textes un par-dessus l'autre : les messages attendent leur tour pis reviennent à la ligne.",
-     "Didacticiel : une carte de bienvenue, pis une démo animée à côté de chaque objectif."
+    "Rapports": [
+     "Pause → Signaler un problème : une case pour décrire le trouble, pis Envoyer.",
+     "Le rapport (version, salle, pouvoirs, erreurs) part direct, sans compte ni adresse.",
+     "Sans Internet, il est copié pour le coller dans un message."
     ]
    }
   }
  },
- "size": 29491632,
- "notes": "Nouveau pouvoir : une démo animée montre le geste, puis un petit entraînement guidé."
+ "size": 29496576,
+ "notes": "« Signaler un problème » envoie maintenant le rapport tout seul."
 }
